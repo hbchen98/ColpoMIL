@@ -1,0 +1,24 @@
+model: colpomil
+backbone: vit_large_patch16_dinov3.lvd1689m
+img_h: 384
+img_w: 512
+max_k: 6
+top_k_patches: 16
+iodine_dropout_p: 0.25
+epochs: 22
+batch_size: 4
+grad_accum: 4
+backbone_lr: 3.5e-5
+head_lr: 3.0e-4
+llrd: 0.88
+freeze_backbone_epochs: 1
+sampling_power: 0.25
+class_weights: [1.0, 1.0, 1.15, 1.05]
+label_smoothing: 0.05
+ordinal_loss_weight: 0.40
+weight_decay: 0.05
+drop_path: 0.25
+dropout: 0.30
+ema_decay: 0.992
+tta_mode: ms5
+seed: 42
